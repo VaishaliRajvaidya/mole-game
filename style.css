@@ -1,0 +1,115 @@
+/* Base Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #ffecd2, #fcb69f); /* Soft gradient */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Game Info Styling */
+.game-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+}
+
+/* Buttons Styling */
+#startButton, #endButton {
+    margin: 10px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(to right, #36d1dc, #5b86e5); /* Blue gradient */
+    color: white;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+#startButton:hover, #endButton:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Game Container */
+.game-container {
+    background: linear-gradient(to bottom right, #a1c4fd, #c2e9fb);
+    display: grid;
+    grid-template-columns: repeat(3, 160px);
+    gap: 15px;
+    border: 2px solid #e0e0e0;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Hole Styling */
+.hole {
+    height: 150px;
+    width: 150px;
+    background: radial-gradient(circle at center, #23395d, #1c2a48);
+    border: 5px solid #333;
+    border-radius: 100px;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.2s ease;
+}
+
+.hole:hover {
+    transform: scale(1.05);
+}
+
+/* Mole Styling */
+.mole {
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url("https://media.geeksforgeeks.org/wp-content/uploads/20231130123541/mole.png");
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 768px) {
+    .game-container {
+        grid-template-columns: repeat(3, 100px);
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .hole {
+        height: 90px;
+        width: 90px;
+    }
+
+    .mole {
+        background-size: 80px;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .game-container {
+        grid-template-columns: repeat(3, 28vw);
+        gap: 8px;
+    }
+
+    .hole {
+        height: 22vw;
+        width: 22vw;
+    }
+
+    .mole {
+        background-size: 20vw;
+    }
+
+    #startButton, #endButton {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
