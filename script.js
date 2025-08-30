@@ -7,9 +7,9 @@ document.addEventListener(
     const endButton = 
         document.getElementById("endButton");
     const scoreDisplay = 
-        document.getElementById("score");
+        document.getElementById("Score");
     const timerDisplay = 
-        document.getElementById("timer");
+        document.getElementById("Timer");
 
     let timer;
     let score = 0;
